@@ -2,8 +2,12 @@
 
 
 
+
 int eliminate(Matrix *mat, Matrix *b)
 {
+
+
+
 	int n = mat->r;
 	double **A = mat->data;
 	double **B = b->data;
